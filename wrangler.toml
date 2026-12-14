@@ -1,0 +1,16 @@
+name = "rutivo-counts"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "COUNTS_KV"
+id = "b464cae7aff8454dac281f7fc588a291"
+
+[[durable_objects.bindings]]
+name = "COUNTS_DO"
+class_name = "CountsAggregator"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CountsAggregator"]
